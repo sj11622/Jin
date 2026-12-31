@@ -1,0 +1,6 @@
+{
+  "name": "한끼 배달",
+  "description": "메뉴 선택부터 쿠폰·포인트 결제, 실시간 배달 현황까지 체험하는 모바일 음식 주문 시뮬레이터입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
